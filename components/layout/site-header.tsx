@@ -93,6 +93,11 @@ export function SiteHeader({
           <ThemeToggle />
           {user ? (
             <>
+              {user.role === "admin" ? (
+                <Link href="/admin" className="btn-ghost btn-sm hidden sm:inline-flex">
+                  Admin
+                </Link>
+              ) : null}
               <Link href="/dashboard" className="hidden items-center gap-2 sm:flex" aria-label="Dashboard">
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-600 text-xs font-semibold text-white">
                   {user.fullName.slice(0, 1).toUpperCase()}
@@ -159,13 +164,24 @@ export function SiteHeader({
               </Link>
             ))}
             {user ? (
-              <Link
-                href="/dashboard"
-                onClick={() => setOpen(false)}
-                className="rounded-lg px-3 py-2 text-sm font-medium text-surface-700 hover:bg-surface-100 dark:text-surface-200 dark:hover:bg-surface-800"
-              >
-                Dashboard
-              </Link>
+              <>
+                {user.role === "admin" ? (
+                  <Link
+                    href="/admin"
+                    onClick={() => setOpen(false)}
+                    className="rounded-lg px-3 py-2 text-sm font-medium text-surface-700 hover:bg-surface-100 dark:text-surface-200 dark:hover:bg-surface-800"
+                  >
+                    Admin
+                  </Link>
+                ) : null}
+                <Link
+                  href="/dashboard"
+                  onClick={() => setOpen(false)}
+                  className="rounded-lg px-3 py-2 text-sm font-medium text-surface-700 hover:bg-surface-100 dark:text-surface-200 dark:hover:bg-surface-800"
+                >
+                  Dashboard
+                </Link>
+              </>
             ) : null}
           </div>
         </div>
