@@ -1,0 +1,541 @@
+{
+  "plans": [
+    {
+      "slug": "free",
+      "name": "Free",
+      "monthly_price_cents": 0,
+      "currency": "usd",
+      "sort_order": 0,
+      "limits": {
+        "max_file_mb": 10,
+        "daily_operations": 20,
+        "monthly_operations": 200,
+        "batch_files": 2,
+        "history_days": 7,
+        "api_access": false,
+        "priority_queue": false,
+        "saved_workflows": false
+      }
+    },
+    {
+      "slug": "starter",
+      "name": "Starter",
+      "monthly_price_cents": 2500,
+      "currency": "usd",
+      "sort_order": 1,
+      "limits": {
+        "max_file_mb": 25,
+        "daily_operations": 150,
+        "monthly_operations": 1500,
+        "batch_files": 10,
+        "history_days": 30,
+        "api_access": false,
+        "priority_queue": false,
+        "saved_workflows": false
+      }
+    },
+    {
+      "slug": "pro",
+      "name": "Pro",
+      "monthly_price_cents": 4900,
+      "currency": "usd",
+      "sort_order": 2,
+      "limits": {
+        "max_file_mb": 50,
+        "daily_operations": 600,
+        "monthly_operations": 6000,
+        "batch_files": 25,
+        "history_days": 90,
+        "api_access": false,
+        "priority_queue": false,
+        "saved_workflows": true
+      }
+    },
+    {
+      "slug": "business",
+      "name": "Business",
+      "monthly_price_cents": 9900,
+      "currency": "usd",
+      "sort_order": 3,
+      "limits": {
+        "max_file_mb": 100,
+        "daily_operations": 2500,
+        "monthly_operations": 25000,
+        "batch_files": 50,
+        "history_days": 365,
+        "api_access": false,
+        "priority_queue": true,
+        "saved_workflows": true
+      }
+    },
+    {
+      "slug": "agency",
+      "name": "Agency",
+      "monthly_price_cents": 19900,
+      "currency": "usd",
+      "sort_order": 4,
+      "limits": {
+        "max_file_mb": 200,
+        "daily_operations": 10000,
+        "monthly_operations": 100000,
+        "batch_files": 100,
+        "history_days": 365,
+        "api_access": true,
+        "priority_queue": true,
+        "saved_workflows": true
+      }
+    }
+  ],
+  "categories": [
+    {
+      "slug": "pdf",
+      "name": "PDF & Document Tools",
+      "description": "Merge, split, rotate, reorder and convert PDF files entirely in your browser.",
+      "sort_order": 0
+    },
+    {
+      "slug": "image",
+      "name": "Image Tools",
+      "description": "Resize, compress, crop, rotate and convert images with fine-grained control.",
+      "sort_order": 1
+    },
+    {
+      "slug": "text",
+      "name": "Text Tools",
+      "description": "Count, clean, compare and transform text instantly with no uploads.",
+      "sort_order": 2
+    },
+    {
+      "slug": "developer",
+      "name": "Developer Tools",
+      "description": "Format, encode, hash and generate developer values locally in your browser.",
+      "sort_order": 3
+    },
+    {
+      "slug": "calculator",
+      "name": "Calculators & Converters",
+      "description": "Everyday calculators and unit converters with instant results.",
+      "sort_order": 4
+    }
+  ],
+  "tools": [
+    {
+      "slug": "pdf-merge",
+      "name": "PDF Merge",
+      "category": "pdf",
+      "tagline": "Combine multiple PDF files into a single document.",
+      "description": "Merge two or more PDF files into one clean document. Reorder the files before merging and download the result instantly. Files are processed locally in your browser, so your documents never leave your device.",
+      "keywords": ["merge pdf", "combine pdf", "join pdf", "pdf merger"],
+      "icon": "Combine",
+      "premium_only": false,
+      "config": { "accept": ".pdf", "max_files": 20, "max_file_mb": 25, "output_format": "pdf" },
+      "faq": [
+        { "q": "Are my PDF files uploaded to a server?", "a": "No. Merging happens locally in your browser using PDF logic. Your files are never uploaded." },
+        { "q": "Is there a limit to how many PDFs I can merge?", "a": "Free plans can merge up to 2 files at once; paid plans support up to 20. Total size limits depend on your plan." }
+      ],
+      "sort_order": 0
+    },
+    {
+      "slug": "pdf-split",
+      "name": "PDF Split",
+      "category": "pdf",
+      "tagline": "Extract pages or page ranges into separate PDF files.",
+      "description": "Split a PDF by entering page ranges, extract every page as a separate file, or pull out a single page. Preview the selected pages and download a ZIP archive of the results.",
+      "keywords": ["split pdf", "extract pdf pages", "separate pdf", "pdf splitter"],
+      "icon": "Split",
+      "premium_only": false,
+      "config": { "accept": ".pdf", "max_files": 1, "max_file_mb": 25, "output_format": "pdf" },
+      "faq": [
+        { "q": "How do I enter page ranges?", "a": "Use commas for individual pages and hyphens for ranges, for example 1-3, 5, 8-10." },
+        { "q": "Can I split several PDFs at once?", "a": "Yes, paid plans support batch processing with multiple files." }
+      ],
+      "sort_order": 1
+    },
+    {
+      "slug": "pdf-rotate",
+      "name": "PDF Rotate",
+      "category": "pdf",
+      "tagline": "Rotate PDF pages by 90, 180 or 270 degrees.",
+      "description": "Rotate all pages or selected pages in a PDF by 90, 180 or 270 degrees. Choose the rotation direction and preview the result before downloading.",
+      "keywords": ["rotate pdf", "turn pdf pages", "pdf rotation"],
+      "icon": "RotateCw",
+      "premium_only": false,
+      "config": { "accept": ".pdf", "max_files": 1, "max_file_mb": 25, "output_format": "pdf" },
+      "faq": [
+        { "q": "Can I rotate only some pages?", "a": "Yes. Select the pages you want to rotate or apply the rotation to the whole document." },
+        { "q": "Will rotation reduce PDF quality?", "a": "No. Rotation is a lossless page transformation and preserves the original content quality." }
+      ],
+      "sort_order": 2
+    },
+    {
+      "slug": "pdf-page-reorder",
+      "name": "PDF Page Reorder",
+      "category": "pdf",
+      "tagline": "Drag and drop pages to rearrange a PDF.",
+      "description": "Reorder, remove and duplicate pages in a PDF with an interactive page list. Drag pages into the order you need and download the rearranged document.",
+      "keywords": ["reorder pdf pages", "arrange pdf", "move pdf pages", "delete pdf page"],
+      "icon": "ArrowUpDown",
+      "premium_only": false,
+      "config": { "accept": ".pdf", "max_files": 1, "max_file_mb": 25, "output_format": "pdf" },
+      "faq": [
+        { "q": "Can I delete pages?", "a": "Yes, remove any page from the list before exporting the reordered PDF." },
+        { "q": "Can I duplicate a page?", "a": "Yes, duplicate any page to repeat it in the output document." }
+      ],
+      "sort_order": 3
+    },
+    {
+      "slug": "images-to-pdf",
+      "name": "Images to PDF",
+      "category": "pdf",
+      "tagline": "Convert JPG and PNG images into a single PDF.",
+      "description": "Turn JPG, PNG or WebP images into a single PDF document. Arrange the images, choose page size and orientation, then download the generated PDF.",
+      "keywords": ["image to pdf", "jpg to pdf", "png to pdf", "photos to pdf"],
+      "icon": "ImagePlus",
+      "premium_only": false,
+      "config": { "accept": ".jpg,.jpeg,.png,.webp", "max_files": 20, "max_file_mb": 25, "output_format": "pdf" },
+      "faq": [
+        { "q": "What image formats are supported?", "a": "JPG, PNG and WebP images are supported." },
+        { "q": "How are images placed on pages?", "a": "Each image is placed on its own page, scaled to fit while preserving aspect ratio." }
+      ],
+      "sort_order": 4
+    },
+    {
+      "slug": "pdf-to-images",
+      "name": "PDF to Images",
+      "category": "pdf",
+      "tagline": "Convert each PDF page into a PNG image.",
+      "description": "Render every page of a PDF as a high-quality PNG image. Choose the zoom level, preview the pages and download all images as a ZIP archive.",
+      "keywords": ["pdf to image", "pdf to png", "convert pdf pages", "pdf rasterize"],
+      "icon": "Images",
+      "premium_only": false,
+      "config": { "accept": ".pdf", "max_files": 1, "max_file_mb": 25, "output_format": "png" },
+      "faq": [
+        { "q": "What image format is used?", "a": "Pages are rendered to PNG for crisp text and transparent backgrounds." },
+        { "q": "Can I convert only selected pages?", "a": "Yes, choose all pages or a specific range before exporting." }
+      ],
+      "sort_order": 5
+    },
+    {
+      "slug": "image-resizer",
+      "name": "Image Resizer",
+      "category": "image",
+      "tagline": "Resize images to exact pixel dimensions.",
+      "description": "Resize JPG, PNG and WebP images to exact width and height values. Lock the aspect ratio, choose a unit and download the resized image without losing control.",
+      "keywords": ["resize image", "image dimensions", "scale image", "picture resizer"],
+      "icon": "Scaling",
+      "premium_only": false,
+      "config": { "accept": ".jpg,.jpeg,.png,.webp", "max_files": 1, "max_file_mb": 25, "output_formats": ["jpg", "png", "webp"] },
+      "faq": [
+        { "q": "Will resizing reduce quality?", "a": "Upscaling cannot add detail. Downscaling is high quality and preserves sharpness." },
+        { "q": "Can I lock the aspect ratio?", "a": "Yes, enable the lock and changing width automatically updates height." }
+      ],
+      "sort_order": 6
+    },
+    {
+      "slug": "image-compressor",
+      "name": "Image Compressor",
+      "category": "image",
+      "tagline": "Reduce image file size while keeping quality.",
+      "description": "Compress JPG, PNG and WebP images to reduce file size. Adjust the quality slider and see a live estimate of the compressed size before downloading.",
+      "keywords": ["compress image", "reduce image size", "optimize image", "image compressor"],
+      "icon": "Minimize2",
+      "premium_only": false,
+      "config": { "accept": ".jpg,.jpeg,.png,.webp", "max_files": 1, "max_file_mb": 25, "output_formats": ["jpg", "png", "webp"] },
+      "faq": [
+        { "q": "What quality should I choose?", "a": "A quality of 70-85 usually gives a small file with no visible difference." },
+        { "q": "Is compression lossless?", "a": "JPG compression is lossy. WebP and PNG can be compressed with minimal or no visible loss." }
+      ],
+      "sort_order": 7
+    },
+    {
+      "slug": "image-cropper",
+      "name": "Image Cropper",
+      "category": "image",
+      "tagline": "Crop images with a visual selection box.",
+      "description": "Crop JPG, PNG and WebP images with a draggable selection. Set exact pixel coordinates, choose common aspect ratios and download the cropped image.",
+      "keywords": ["crop image", "trim image", "image cropper", "cut picture"],
+      "icon": "Crop",
+      "premium_only": false,
+      "config": { "accept": ".jpg,.jpeg,.png,.webp", "max_files": 1, "max_file_mb": 25, "output_formats": ["jpg", "png", "webp"] },
+      "faq": [
+        { "q": "Can I crop to a fixed ratio?", "a": "Yes, choose ratios such as 1:1, 4:3, 16:9 or enter custom dimensions." },
+        { "q": "Does cropping change the original file?", "a": "No, the original file is untouched. Only the downloaded result is cropped." }
+      ],
+      "sort_order": 8
+    },
+    {
+      "slug": "image-format-converter",
+      "name": "Image Format Converter",
+      "category": "image",
+      "tagline": "Convert images between JPG, PNG and WebP.",
+      "description": "Convert images between JPG, PNG and WebP formats. Preview the result, adjust quality for lossy formats and download the converted file.",
+      "keywords": ["convert image", "jpg to png", "png to webp", "image converter"],
+      "icon": "RefreshCw",
+      "premium_only": false,
+      "config": { "accept": ".jpg,.jpeg,.png,.webp", "max_files": 1, "max_file_mb": 25, "output_formats": ["jpg", "png", "webp"] },
+      "faq": [
+        { "q": "Which format should I use?", "a": "JPG for photographs, PNG for graphics with transparency, WebP for the smallest files." },
+        { "q": "Can I convert multiple images?", "a": "Yes, paid plans support batch conversion of several images at once." }
+      ],
+      "sort_order": 9
+    },
+    {
+      "slug": "image-rotator",
+      "name": "Image Rotator",
+      "category": "image",
+      "tagline": "Rotate and flip images freely.",
+      "description": "Rotate images by 90, 180 or 270 degrees or flip them horizontally and vertically. Preview the transformation and download the result.",
+      "keywords": ["rotate image", "flip image", "turn picture", "image rotation"],
+      "icon": "RotateCcw",
+      "premium_only": false,
+      "config": { "accept": ".jpg,.jpeg,.png,.webp", "max_files": 1, "max_file_mb": 25, "output_formats": ["jpg", "png", "webp"] },
+      "faq": [
+        { "q": "Can I rotate by any angle?", "a": "Fixed 90-degree increments and horizontal/vertical flips are supported for clean, lossless results." },
+        { "q": "Will rotation reduce quality?", "a": "Rotation by 90 degrees is lossless for the pixel data." }
+      ],
+      "sort_order": 10
+    },
+    {
+      "slug": "word-counter",
+      "name": "Word Counter",
+      "category": "text",
+      "tagline": "Count words, characters, sentences and paragraphs.",
+      "description": "Get instant word, character, sentence, paragraph and reading-time statistics for any text. Paste or type your content and watch the counts update live.",
+      "keywords": ["word counter", "character count", "word count", "text statistics"],
+      "icon": "Type",
+      "premium_only": false,
+      "config": { "max_input_chars": 200000 },
+      "faq": [
+        { "q": "How is reading time calculated?", "a": "Reading time uses an average of 225 words per minute." },
+        { "q": "Does it count spaces?", "a": "You can see both character count with spaces and without spaces." }
+      ],
+      "sort_order": 11
+    },
+    {
+      "slug": "case-converter",
+      "name": "Case Converter",
+      "category": "text",
+      "tagline": "Convert text between upper, lower, title and sentence case.",
+      "description": "Transform text into uppercase, lowercase, title case, sentence case, camelCase, PascalCase, snake_case and kebab-case with one click.",
+      "keywords": ["case converter", "uppercase", "lowercase", "title case", "text case"],
+      "icon": "CaseUpper",
+      "premium_only": false,
+      "config": { "max_input_chars": 200000 },
+      "faq": [
+        { "q": "What is the difference between title case and sentence case?", "a": "Title case capitalises the first letter of every word, while sentence case capitalises only the first letter of each sentence." },
+        { "q": "Can I convert programming-style cases?", "a": "Yes, camelCase, PascalCase, snake_case and kebab-case are supported." }
+      ],
+      "sort_order": 12
+    },
+    {
+      "slug": "remove-duplicate-lines",
+      "name": "Remove Duplicate Lines",
+      "category": "text",
+      "tagline": "Delete repeated lines and keep unique entries.",
+      "description": "Remove duplicate lines from a list while preserving the original order. Optionally ignore case and trim whitespace, then copy or download the cleaned text.",
+      "keywords": ["remove duplicate lines", "dedupe text", "unique lines", "clean list"],
+      "icon": "ListX",
+      "premium_only": false,
+      "config": { "max_input_chars": 200000 },
+      "faq": [
+        { "q": "Is the order preserved?", "a": "Yes, the first occurrence of each line is kept in its original position." },
+        { "q": "Can it be case-insensitive?", "a": "Yes, enable the ignore-case option to treat Hello and hello as duplicates." }
+      ],
+      "sort_order": 13
+    },
+    {
+      "slug": "sort-text-lines",
+      "name": "Sort Text Lines",
+      "category": "text",
+      "tagline": "Sort lines alphabetically, numerically or by length.",
+      "description": "Sort lines of text ascending or descending, numerically or alphabetically, and optionally remove duplicates or blank lines before sorting.",
+      "keywords": ["sort lines", "alphabetize", "sort text", "order list"],
+      "icon": "ArrowDownWideNarrow",
+      "premium_only": false,
+      "config": { "max_input_chars": 200000 },
+      "faq": [
+        { "q": "Can I sort numbers correctly?", "a": "Yes, choose numeric sorting so 2 comes before 10." },
+        { "q": "Can I remove blank lines?", "a": "Yes, blank lines can be removed automatically before sorting." }
+      ],
+      "sort_order": 14
+    },
+    {
+      "slug": "text-diff",
+      "name": "Text Diff / Comparison",
+      "category": "text",
+      "tagline": "Compare two texts and highlight the differences.",
+      "description": "Compare two pieces of text side by side and see added, removed and unchanged lines highlighted. Choose line-by-line or word-by-word comparison.",
+      "keywords": ["text diff", "compare text", "difference checker", "text comparison"],
+      "icon": "Diff",
+      "premium_only": false,
+      "config": { "max_input_chars": 100000 },
+      "faq": [
+        { "q": "What is the difference between line and word mode?", "a": "Line mode highlights whole changed lines, while word mode highlights the exact words that differ." },
+        { "q": "Can I compare code?", "a": "Yes, the comparison works well for code, configuration and plain text." }
+      ],
+      "sort_order": 15
+    },
+    {
+      "slug": "slug-generator",
+      "name": "URL Slug Generator",
+      "category": "text",
+      "tagline": "Turn any title into a clean URL slug.",
+      "description": "Convert headings and titles into SEO-friendly URL slugs. Control the separator, casing and maximum length, and copy the result instantly.",
+      "keywords": ["slug generator", "url slug", "seo slug", "permalink"],
+      "icon": "Link2",
+      "premium_only": false,
+      "config": { "max_input_chars": 5000 },
+      "faq": [
+        { "q": "What characters are removed?", "a": "Spaces and punctuation are replaced with the separator, and accented characters are transliterated." },
+        { "q": "Can I generate multiple slugs at once?", "a": "Yes, enter one title per line to generate a slug for each." }
+      ],
+      "sort_order": 16
+    },
+    {
+      "slug": "json-formatter",
+      "name": "JSON Formatter & Validator",
+      "category": "developer",
+      "tagline": "Format, minify and validate JSON with syntax highlighting.",
+      "description": "Paste JSON to format it with indentation, minify it, or validate syntax and see helpful error messages with line numbers. Everything runs locally.",
+      "keywords": ["json formatter", "json validator", "prettify json", "minify json"],
+      "icon": "Braces",
+      "premium_only": false,
+      "config": { "max_input_chars": 200000 },
+      "faq": [
+        { "q": "Does it validate JSON Schema?", "a": "It validates JSON syntax and reports the exact position of errors. JSON Schema validation can be added on request." },
+        { "q": "Is my data sent anywhere?", "a": "No. Formatting and validation happen entirely in your browser." }
+      ],
+      "sort_order": 17
+    },
+    {
+      "slug": "base64-encoder-decoder",
+      "name": "Base64 Encoder / Decoder",
+      "category": "developer",
+      "tagline": "Encode and decode Base64 text instantly.",
+      "description": "Encode plain text to Base64 or decode Base64 back to text. Support for URL-safe Base64 and file encoding makes this a handy everyday developer utility.",
+      "keywords": ["base64 encode", "base64 decode", "base64 converter"],
+      "icon": "Binary",
+      "premium_only": false,
+      "config": { "max_input_chars": 200000 },
+      "faq": [
+        { "q": "What is URL-safe Base64?", "a": "URL-safe Base64 replaces + and / with - and _ so the result can be used in URLs." },
+        { "q": "Can I encode a file?", "a": "Yes, choose a file and it will be encoded without uploading it to a server." }
+      ],
+      "sort_order": 18
+    },
+    {
+      "slug": "url-encoder-decoder",
+      "name": "URL Encoder / Decoder",
+      "category": "developer",
+      "tagline": "Encode and decode URL components safely.",
+      "description": "Encode URLs and query parameters or decode encoded strings. Choose between full URI encoding and component encoding for accurate results.",
+      "keywords": ["url encoder", "url decode", "percent encoding", "uri encode"],
+      "icon": "Globe",
+      "premium_only": false,
+      "config": { "max_input_chars": 200000 },
+      "faq": [
+        { "q": "What is the difference between encodeURI and encodeURIComponent?", "a": "encodeURIComponent encodes everything except a few safe characters, making it suitable for query parameter values." },
+        { "q": "Can I decode malformed input?", "a": "Invalid percent sequences are reported with a clear error instead of failing silently." }
+      ],
+      "sort_order": 19
+    },
+    {
+      "slug": "uuid-generator",
+      "name": "UUID Generator",
+      "category": "developer",
+      "tagline": "Generate random UUIDs (v4) and GUIDs.",
+      "description": "Generate cryptographically random UUID version 4 values, or deterministic UUID v5 values from a namespace and name. Choose the format and quantity.",
+      "keywords": ["uuid generator", "guid generator", "random uuid", "uuid v4"],
+      "icon": "Sparkles",
+      "premium_only": false,
+      "config": { "max_count": 100 },
+      "faq": [
+        { "q": "Are the UUIDs truly random?", "a": "Yes, version 4 UUIDs are generated with the browser's cryptographically secure random number generator." },
+        { "q": "What is UUID v5?", "a": "Version 5 UUIDs are deterministic: the same namespace and name always produce the same UUID." }
+      ],
+      "sort_order": 20
+    },
+    {
+      "slug": "sha-hash-generator",
+      "name": "SHA Hash Generator",
+      "category": "developer",
+      "tagline": "Compute SHA-1, SHA-256, SHA-384 and SHA-512 hashes.",
+      "description": "Generate SHA-1, SHA-256, SHA-384 and SHA-512 hashes for text or files. Compare hashes and copy the result with one click.",
+      "keywords": ["sha256", "sha512", "hash generator", "checksum"],
+      "icon": "KeyRound",
+      "premium_only": false,
+      "config": { "max_input_chars": 200000 },
+      "faq": [
+        { "q": "Which algorithm should I use?", "a": "SHA-256 is the recommended general-purpose choice for integrity checks." },
+        { "q": "Can I hash a file?", "a": "Yes, files are hashed locally in your browser and never uploaded." }
+      ],
+      "sort_order": 21
+    },
+    {
+      "slug": "unix-timestamp-converter",
+      "name": "Unix Timestamp Converter",
+      "category": "developer",
+      "tagline": "Convert between Unix timestamps and dates.",
+      "description": "Convert Unix timestamps in seconds, milliseconds, microseconds and nanoseconds to human-readable dates, and convert dates back to timestamps in any timezone.",
+      "keywords": ["unix timestamp", "epoch converter", "timestamp to date", "epoch time"],
+      "icon": "Clock3",
+      "premium_only": false,
+      "config": {},
+      "faq": [
+        { "q": "What is the Unix epoch?", "a": "The Unix epoch is 00:00:00 UTC on 1 January 1970. Timestamps count the time elapsed since then." },
+        { "q": "How do I enter a millisecond timestamp?", "a": "Choose the millisecond unit, or paste a 13-digit value and it will be detected automatically." }
+      ],
+      "sort_order": 22
+    },
+    {
+      "slug": "percentage-calculator",
+      "name": "Percentage Calculator",
+      "category": "calculator",
+      "tagline": "Calculate percentages, increases and decreases.",
+      "description": "Answer common percentage questions: what is X% of Y, what percentage is X of Y, and what is the percentage change between two values.",
+      "keywords": ["percentage calculator", "percent of", "percentage change", "discount calculator"],
+      "icon": "Percent",
+      "premium_only": false,
+      "config": {},
+      "faq": [
+        { "q": "How do I calculate a discount?", "a": "Enter the original price and the discount percentage to see the final price and the amount saved." },
+        { "q": "Can I calculate percentage change?", "a": "Yes, enter the old and new values to see the increase or decrease as a percentage." }
+      ],
+      "sort_order": 23
+    },
+    {
+      "slug": "unit-converter",
+      "name": "Unit Converter",
+      "category": "calculator",
+      "tagline": "Convert length, weight, temperature, volume and time.",
+      "description": "Convert between common units for length, weight, temperature, volume and time. Results update instantly as you type.",
+      "keywords": ["unit converter", "length converter", "weight converter", "temperature converter"],
+      "icon": "Ruler",
+      "premium_only": false,
+      "config": {},
+      "faq": [
+        { "q": "Which unit categories are supported?", "a": "Length, weight, temperature, volume and time are supported at launch." },
+        { "q": "Are conversions exact?", "a": "Conversions use standard definitions and are rounded for readability." }
+      ],
+      "sort_order": 24
+    }
+  ],
+  "settings": {
+    "site": {
+      "name": "UtilityHub",
+      "tagline": "Your Everyday Digital Toolbox.",
+      "description": "Access powerful online tools for PDFs, images, text, development and everyday calculations. Fast, simple and available anywhere.",
+      "hero_headline": "Everything You Need. One Simple Platform.",
+      "hero_subtext": "Access powerful online tools for PDFs, images, text, development and everyday calculations. Fast, simple and available anywhere.",
+      "support_email": "support@utilityhub.local",
+      "maintenance_mode": false
+    },
+    "limits": {
+      "max_upload_mb": 50,
+      "temp_retention_minutes": 60
+    },
+    "email": {
+      "from": "no-reply@utilityhub.local"
+    }
+  }
+}
