@@ -1,0 +1,42 @@
+{
+  "name": "utilityhub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UtilityHub - Your Everyday Digital Toolbox. A global multi-utility SaaS platform.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "node scripts/migrate.mjs",
+    "db:seed": "node scripts/seed.mjs",
+    "db:reset": "node scripts/reset.mjs",
+    "postinstall": "node scripts/copy-assets.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0",
+    "clsx": "2.1.1",
+    "jszip": "^3.10.1",
+    "lucide-react": "1.91.0",
+    "next": "15.5.29",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "stripe": "23.3.0",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

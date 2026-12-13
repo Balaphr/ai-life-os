@@ -1,0 +1,339 @@
+{
+  "pdf-merge": {
+    "instructions": [
+      "Click \"Add PDFs\" or drag files onto the upload area.",
+      "Drag the file cards to set the merge order.",
+      "Choose whether to keep or remove duplicate pages (optional).",
+      "Click \"Merge PDFs\" and wait for processing to finish.",
+      "Download the merged document or start over with the reset button."
+    ],
+    "examples": [
+      { "label": "Merge two contracts", "value": "contract-part-1.pdf + contract-part-2.pdf -> contract-full.pdf" },
+      { "label": "Combine scanned pages", "value": "scan-01.pdf, scan-02.pdf, scan-03.pdf -> scanned-document.pdf" }
+    ],
+    "related": ["pdf-split", "pdf-page-reorder", "pdf-rotate"]
+  },
+  "pdf-split": {
+    "instructions": [
+      "Upload a PDF file.",
+      "Choose \"Every page\", \"Selected pages\" or \"Custom ranges\".",
+      "Enter the page ranges you want to extract, for example 1-3, 5, 8-10.",
+      "Click \"Split PDF\" to generate the separate documents.",
+      "Download the results as a ZIP archive."
+    ],
+    "examples": [
+      { "label": "Extract a chapter", "value": "pages 12-24 from a 60-page e-book" },
+      { "label": "Split every page", "value": "a 10-page invoice bundle into 10 individual PDFs" }
+    ],
+    "related": ["pdf-merge", "pdf-page-reorder", "pdf-to-images"]
+  },
+  "pdf-rotate": {
+    "instructions": [
+      "Upload the PDF you want to rotate.",
+      "Select the pages to rotate: all pages or specific pages.",
+      "Choose 90, 180 or 270 degrees and the rotation direction.",
+      "Click \"Rotate PDF\".",
+      "Download the rotated document."
+    ],
+    "examples": [
+      { "label": "Fix a sideways scan", "value": "rotate all pages by 90 degrees clockwise" },
+      { "label": "Rotate one page", "value": "rotate page 4 by 180 degrees" }
+    ],
+    "related": ["pdf-page-reorder", "pdf-split", "pdf-merge"]
+  },
+  "pdf-page-reorder": {
+    "instructions": [
+      "Upload a PDF file.",
+      "Use the arrows or drag pages to rearrange them.",
+      "Remove any page you do not need, or duplicate a page.",
+      "Click \"Apply order\" to rebuild the document.",
+      "Download the reordered PDF."
+    ],
+    "examples": [
+      { "label": "Move an appendix", "value": "move page 20 to page 5" },
+      { "label": "Remove a blank page", "value": "delete page 3 from a 12-page document" }
+    ],
+    "related": ["pdf-split", "pdf-rotate", "pdf-merge"]
+  },
+  "images-to-pdf": {
+    "instructions": [
+      "Add JPG, PNG or WebP images.",
+      "Arrange the images in the order they should appear.",
+      "Choose the page size (A4, Letter or image size) and orientation.",
+      "Click \"Create PDF\".",
+      "Download the generated PDF document."
+    ],
+    "examples": [
+      { "label": "Photo album", "value": "12 holiday photos combined into one PDF" },
+      { "label": "Scan to PDF", "value": "5 phone scans of a form saved as a single PDF" }
+    ],
+    "related": ["pdf-merge", "pdf-to-images", "image-resizer"]
+  },
+  "pdf-to-images": {
+    "instructions": [
+      "Upload a PDF file.",
+      "Choose all pages or a page range.",
+      "Set the zoom level to control image quality.",
+      "Click \"Convert to images\".",
+      "Download the PNG images as a ZIP archive."
+    ],
+    "examples": [
+      { "label": "Export a slide deck", "value": "convert 20 slides into PNG images" },
+      { "label": "Extract a diagram", "value": "convert page 7 at 2x zoom for a crisp image" }
+    ],
+    "related": ["images-to-pdf", "pdf-split", "pdf-page-reorder"]
+  },
+  "image-resizer": {
+    "instructions": [
+      "Upload a JPG, PNG or WebP image.",
+      "Enter the target width or height in pixels.",
+      "Enable the aspect-ratio lock to keep proportions.",
+      "Choose the output format and click \"Resize\".",
+      "Preview the result and download it."
+    ],
+    "examples": [
+      { "label": "Profile picture", "value": "resize a 3000px photo to 400x400" },
+      { "label": "Website banner", "value": "resize an image to 1200px wide" }
+    ],
+    "related": ["image-compressor", "image-cropper", "image-format-converter"]
+  },
+  "image-compressor": {
+    "instructions": [
+      "Upload an image.",
+      "Move the quality slider to balance size and quality.",
+      "Compare the original and compressed file sizes.",
+      "Choose the output format if needed.",
+      "Click \"Compress\" and download the smaller image."
+    ],
+    "examples": [
+      { "label": "Speed up a page", "value": "compress a 4 MB photo to under 300 KB" },
+      { "label": "Email attachment", "value": "reduce a PNG screenshot for a support ticket" }
+    ],
+    "related": ["image-resizer", "image-format-converter", "image-cropper"]
+  },
+  "image-cropper": {
+    "instructions": [
+      "Upload an image.",
+      "Drag the selection box to choose the area to keep.",
+      "Pick a fixed aspect ratio or enter exact pixel dimensions.",
+      "Preview the cropped result.",
+      "Click \"Crop\" and download the image."
+    ],
+    "examples": [
+      { "label": "Square thumbnail", "value": "crop a photo to a 1:1 square" },
+      { "label": "Remove a border", "value": "crop 40px from each edge" }
+    ],
+    "related": ["image-resizer", "image-compressor", "image-rotator"]
+  },
+  "image-format-converter": {
+    "instructions": [
+      "Upload a JPG, PNG or WebP image.",
+      "Choose the output format.",
+      "Adjust quality if the target format is lossy.",
+      "Click \"Convert\".",
+      "Download the converted image."
+    ],
+    "examples": [
+      { "label": "PNG to JPG", "value": "convert a screenshot with no transparency to JPG" },
+      { "label": "JPG to WebP", "value": "create a smaller WebP for the web" }
+    ],
+    "related": ["image-compressor", "image-resizer", "image-cropper"]
+  },
+  "image-rotator": {
+    "instructions": [
+      "Upload an image.",
+      "Choose a 90, 180 or 270 degree rotation, or flip horizontally/vertically.",
+      "Preview the transformation.",
+      "Click \"Apply\".",
+      "Download the rotated image."
+    ],
+    "examples": [
+      { "label": "Fix phone orientation", "value": "rotate a portrait photo by 90 degrees" },
+      { "label": "Mirror a logo", "value": "flip an image horizontally" }
+    ],
+    "related": ["image-cropper", "image-resizer", "image-format-converter"]
+  },
+  "word-counter": {
+    "instructions": [
+      "Paste or type your text into the editor.",
+      "Read the live word, character, sentence and paragraph counts.",
+      "Check the estimated reading time.",
+      "Use the copy or clear button as needed."
+    ],
+    "examples": [
+      { "label": "Blog post", "value": "1,200 words is about 5 minutes of reading" },
+      { "label": "Essay limit", "value": "check that an essay stays under 500 words" }
+    ],
+    "related": ["case-converter", "slug-generator", "remove-duplicate-lines"]
+  },
+  "case-converter": {
+    "instructions": [
+      "Paste or type your text.",
+      "Choose the target case: upper, lower, title, sentence, camel, Pascal, snake or kebab.",
+      "View the converted result instantly.",
+      "Copy the result with one click."
+    ],
+    "examples": [
+      { "label": "Variable names", "value": "\"user profile name\" -> \"userProfileName\"" },
+      { "label": "Headings", "value": "\"the quick brown fox\" -> \"The Quick Brown Fox\"" }
+    ],
+    "related": ["slug-generator", "word-counter", "sort-text-lines"]
+  },
+  "remove-duplicate-lines": {
+    "instructions": [
+      "Paste your list, one entry per line.",
+      "Choose whether to ignore case and trim whitespace.",
+      "Click \"Remove duplicates\".",
+      "Copy or download the unique lines."
+    ],
+    "examples": [
+      { "label": "Email list", "value": "remove repeated addresses from a mailing list" },
+      { "label": "Tag list", "value": "deduplicate tags before importing them" }
+    ],
+    "related": ["sort-text-lines", "word-counter", "text-diff"]
+  },
+  "sort-text-lines": {
+    "instructions": [
+      "Paste your lines, one per line.",
+      "Choose alphabetical or numeric sorting.",
+      "Pick ascending or descending order.",
+      "Optionally remove blank lines and duplicates.",
+      "Click \"Sort\" and copy or download the result."
+    ],
+    "examples": [
+      { "label": "Name list", "value": "alphabetise a list of attendees" },
+      { "label": "Numbers", "value": "order 2, 10, 1 numerically instead of 1, 10, 2" }
+    ],
+    "related": ["remove-duplicate-lines", "case-converter", "word-counter"]
+  },
+  "text-diff": {
+    "instructions": [
+      "Paste the original text in the left panel and the changed text in the right panel.",
+      "Choose line-by-line or word-by-word comparison.",
+      "Review the highlighted additions and removals.",
+      "Copy the unified diff if needed."
+    ],
+    "examples": [
+      { "label": "Contract edits", "value": "compare two versions of a terms document" },
+      { "label": "Code review", "value": "see exactly which lines changed in a config file" }
+    ],
+    "related": ["word-counter", "remove-duplicate-lines", "case-converter"]
+  },
+  "slug-generator": {
+    "instructions": [
+      "Enter a title or heading, one per line.",
+      "Choose the separator and casing.",
+      "Set a maximum length if required.",
+      "Copy the generated slugs."
+    ],
+    "examples": [
+      { "label": "Blog title", "value": "\"My Summer Travel Tips\" -> \"my-summer-travel-tips\"" },
+      { "label": "Product name", "value": "\"Blue Cotton T-Shirt (L)\" -> \"blue-cotton-t-shirt-l\"" }
+    ],
+    "related": ["case-converter", "url-encoder-decoder", "word-counter"]
+  },
+  "json-formatter": {
+    "instructions": [
+      "Paste your JSON into the input area.",
+      "Click \"Format\" to pretty-print or \"Minify\" to compress.",
+      "Read validation errors with line numbers if the JSON is invalid.",
+      "Copy the formatted result."
+    ],
+    "examples": [
+      { "label": "Read an API response", "value": "pretty-print a minified API payload" },
+      { "label": "Find a syntax error", "value": "locate a missing comma on line 18" }
+    ],
+    "related": ["base64-encoder-decoder", "url-encoder-decoder", "sha-hash-generator"]
+  },
+  "base64-encoder-decoder": {
+    "instructions": [
+      "Paste text or choose a file.",
+      "Choose \"Encode\" or \"Decode\".",
+      "Toggle URL-safe Base64 if needed.",
+      "Copy the result."
+    ],
+    "examples": [
+      { "label": "Embed an image", "value": "encode a small icon for a data URI" },
+      { "label": "Decode a token", "value": "decode a Base64-encoded JWT payload" }
+    ],
+    "related": ["url-encoder-decoder", "json-formatter", "sha-hash-generator"]
+  },
+  "url-encoder-decoder": {
+    "instructions": [
+      "Paste the URL or text.",
+      "Choose full URL encoding or component encoding.",
+      "Click \"Encode\" or \"Decode\".",
+      "Copy the result."
+    ],
+    "examples": [
+      { "label": "Query parameter", "value": "\"hello world & more\" -> \"hello%20world%20%26%20more\"" },
+      { "label": "Decode a link", "value": "recover the original text from an encoded URL" }
+    ],
+    "related": ["slug-generator", "base64-encoder-decoder", "json-formatter"]
+  },
+  "uuid-generator": {
+    "instructions": [
+      "Choose the number of UUIDs to generate.",
+      "Pick version 4 (random) or version 5 (deterministic).",
+      "Choose the format: standard, braces or uppercase.",
+      "Click \"Generate\" and copy the values."
+    ],
+    "examples": [
+      { "label": "Test data", "value": "generate 10 random UUIDs for fixtures" },
+      { "label": "Deterministic id", "value": "derive a stable UUID from a namespace and name" }
+    ],
+    "related": ["sha-hash-generator", "base64-encoder-decoder", "unix-timestamp-converter"]
+  },
+  "sha-hash-generator": {
+    "instructions": [
+      "Paste text or choose a file.",
+      "Select SHA-1, SHA-256, SHA-384 or SHA-512.",
+      "Click \"Generate\".",
+      "Copy the hash or compare it with another value."
+    ],
+    "examples": [
+      { "label": "Verify a download", "value": "compare a file's SHA-256 with the published checksum" },
+      { "label": "Fingerprint text", "value": "hash a licence key for storage" }
+    ],
+    "related": ["uuid-generator", "base64-encoder-decoder", "json-formatter"]
+  },
+  "unix-timestamp-converter": {
+    "instructions": [
+      "Enter a Unix timestamp or a human-readable date.",
+      "Choose the unit: seconds, milliseconds, microseconds or nanoseconds.",
+      "Read the converted value instantly.",
+      "Copy the result."
+    ],
+    "examples": [
+      { "label": "Now", "value": "convert the current time to a Unix timestamp" },
+      { "label": "Log entry", "value": "turn 1700000000 into 2023-11-14 22:13:20 UTC" }
+    ],
+    "related": ["uuid-generator", "percentage-calculator", "json-formatter"]
+  },
+  "percentage-calculator": {
+    "instructions": [
+      "Choose the calculation type: percentage of, percentage change, or discount.",
+      "Enter the two values.",
+      "Read the result instantly.",
+      "Use the reset button for a new calculation."
+    ],
+    "examples": [
+      { "label": "Tip", "value": "18% of $42.50 is $7.65" },
+      { "label": "Price drop", "value": "from $80 to $64 is a 20% decrease" }
+    ],
+    "related": ["unit-converter", "word-counter", "unix-timestamp-converter"]
+  },
+  "unit-converter": {
+    "instructions": [
+      "Select a category: length, weight, temperature, volume or time.",
+      "Choose the source and target units.",
+      "Enter the value to convert.",
+      "Read the result instantly."
+    ],
+    "examples": [
+      { "label": "Distance", "value": "5 kilometres = 3.10686 miles" },
+      { "label": "Temperature", "value": "100 degrees Celsius = 212 degrees Fahrenheit" }
+    ],
+    "related": ["percentage-calculator", "word-counter", "unix-timestamp-converter"]
+  }
+}
